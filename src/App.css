@@ -1,500 +1,455 @@
-.app-shell {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
+/* Basic SmartPark CSS */
+
+* {
+  box-sizing: border-box;
 }
 
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: white;
+  color: #222;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navigation */
+
 .topbar {
-    height: 76px;
-    padding: 0 7%;
-    background: #ffffff;
-    border-bottom: 1px solid #e8edf4;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+  padding: 15px 5%;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .brand {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: #172b4d;
-    text-decoration: none;
-    font-size: 23px;
-    font-weight: bold;
+  color: black;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
 }
 
 .brand-icon {
-    width: 36px;
-    height: 36px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 10px;
-    background: #1769e0;
-    color: white;
+  display: none;
 }
 
 .brand-light {
-    color: #1769e0;
+  color: gray;
 }
 
 nav {
-    display: flex;
-    gap: 30px;
+  display: flex;
+  gap: 20px;
 }
 
 nav a {
-    color: #526078;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: bold;
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
 }
 
-nav a:hover {
-    color: #1769e0;
-}
+/* Main content */
 
 main {
-    flex: 1;
+  flex: 1;
 }
 
 .page-container {
-    width: 86%;
-    max-width: 1200px;
-    margin: 42px auto 60px;
+  width: 90%;
+  max-width: 1100px;
+  margin: 30px auto;
 }
 
 .page-heading {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
 }
 
 .eyebrow {
-    color: #1769e0;
-    font-size: 11px;
-    font-weight: bold;
-    letter-spacing: 1.5px;
-    margin: 0 0 9px;
+  display: none;
 }
 
 .page-heading h1 {
-    font-size: 32px;
-    margin: 0 0 9px;
-    color: #172b4d;
+  font-size: 25px;
+  margin: 0 0 8px;
 }
 
 .sub-heading {
-    margin: 0;
-    color: #78859a;
-    font-size: 14px;
+  font-size: 14px;
+  color: gray;
+  margin: 0;
 }
 
+/* Slot summary */
+
 .slot-summary {
-    min-width: 145px;
-    padding: 15px 20px;
-    background: #eaf2ff;
-    border-radius: 12px;
-    display: flex;
-    flex-direction: column;
-    text-align: center;
+  padding: 10px 18px;
+  border: 1px solid #ddd;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
 }
 
 .slot-summary strong {
-    color: #1769e0;
-    font-size: 27px;
+  font-size: 22px;
 }
 
 .slot-summary span {
-    color: #65748b;
-    font-size: 12px;
-    margin-top: 3px;
+  font-size: 12px;
+  color: gray;
 }
 
+/* Booking layout */
+
 .booking-layout {
-    display: grid;
-    grid-template-columns: 1.45fr 0.85fr;
-    gap: 22px;
-    align-items: start;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 20px;
+  align-items: start;
 }
 
 .panel {
-    background: white;
-    border: 1px solid #e8edf4;
-    border-radius: 15px;
-    box-shadow: 0 5px 22px rgba(28, 48, 82, 0.04);
-}
-
-.parking-panel {
-    padding: 25px;
+  border: 1px solid #ddd;
+  padding: 20px;
 }
 
 .panel-heading {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
 }
 
-.panel-heading h2, .form-panel h2 {
-    margin: 0 0 7px;
-    color: #1c2d49;
-    font-size: 19px;
+.panel-heading h2,
+.form-panel h2 {
+  font-size: 18px;
+  margin: 0 0 8px;
 }
 
-.panel-heading p, .form-description {
-    color: #8994a6;
-    font-size: 12px;
-    margin: 0;
+.panel-heading p,
+.form-description {
+  font-size: 13px;
+  color: gray;
+  margin: 0;
 }
+
+/* Legend */
 
 .legend {
-    display: flex;
-    gap: 13px;
-    color: #758198;
-    font-size: 11px;
-    white-space: nowrap;
+  display: flex;
+  gap: 12px;
+  font-size: 12px;
 }
 
 .legend span {
-    display: flex;
-    align-items: center;
-    gap: 5px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
 }
 
 .legend-dot {
-    display: inline-block;
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
+  width: 10px;
+  height: 10px;
+  display: inline-block;
+  border-radius: 2px;
 }
 
-.available-dot { background: #21a675; }
-.booked-dot { background: #e25b65; }
+.available-dot {
+  background: #66b879;
+}
+
+.booked-dot {
+  background: #dc7777;
+}
+
+/* Parking area */
 
 .parking-entry {
-    width: 65%;
-    margin: 27px auto 22px;
-    padding: 9px;
-    text-align: center;
-    border-top: 3px dashed #9eabc0;
-    border-bottom: 1px solid #e6ebf2;
-    color: #8994a6;
-    font-size: 10px;
-    letter-spacing: 2px;
+  width: 70%;
+  margin: 25px auto;
+  padding: 10px;
+  text-align: center;
+  border: 1px dashed #aaa;
+  color: #555;
+  font-size: 12px;
 }
 
 .slot-grid {
-    display: grid;
-    grid-template-columns: repeat(5, minmax(65px, 1fr));
-    gap: 12px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
 }
 
+/* Simple slot cards */
+
 .parking-slot {
-    min-height: 91px;
-    padding: 10px 4px;
-    margin: 0;
-    border: 1px solid #bce8d7;
-    border-radius: 9px;
-    background: #effaf5;
-    color: #16845d;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 4px;
-    cursor: pointer;
+  min-height: 75px;
+  padding: 10px 5px;
+  border: 1px solid #b5d9bd;
+  border-radius: 3px;
+  background: #dff2e3;
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
 }
 
 .parking-slot:hover:not(:disabled) {
-    border-color: #16845d;
-    background: #dcf5e9;
+  border-color: #26843d;
 }
 
 .parking-slot.selected {
-    border: 2px solid #1769e0;
-    background: #eaf2ff;
-    color: #1769e0;
+  background: #dce9ff;
+  border: 2px solid #3978d5;
 }
 
 .parking-slot.booked {
-    border-color: #f3c7cb;
-    background: #fff1f2;
-    color: #d64b58;
-    cursor: not-allowed;
-    opacity: 1;
+  background: #f8dddd;
+  border: 1px solid #e5aaaa;
+  color: #922b2b;
+  cursor: not-allowed;
+  opacity: 1;
 }
 
 .car-symbol {
-    font-size: 18px;
-    font-weight: bold;
+  display: none;
 }
 
 .parking-slot > span:nth-child(2) {
-    font-size: 12px;
-    font-weight: bold;
+  font-size: 14px;
+  font-weight: bold;
 }
 
 .parking-slot small {
-    font-size: 9px;
+  font-size: 11px;
 }
 
-.form-panel {
-    padding: 25px;
-}
+/* Booking form */
 
 .form-title-icon {
-    width: 34px;
-    height: 34px;
-    margin-bottom: 15px;
-    border-radius: 9px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background: #eaf2ff;
-    color: #1769e0;
-    font-size: 23px;
+  display: none;
 }
 
 .form-description {
-    line-height: 1.6;
-    margin-bottom: 23px;
+  margin-bottom: 20px;
+  line-height: 1.5;
 }
 
 .empty-selection {
-    padding: 32px 10px;
-    text-align: center;
-    border: 1px dashed #dce3ed;
-    border-radius: 10px;
+  padding: 25px 10px;
+  text-align: center;
+  border: 1px dashed #ccc;
 }
 
 .empty-icon {
-    width: 45px;
-    height: 45px;
-    margin: 0 auto 13px;
-    border-radius: 50%;
-    background: #eaf2ff;
-    color: #1769e0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 20px;
-    font-weight: bold;
+  display: none;
 }
 
-.empty-selection h3, .no-bookings h2 {
-    margin: 0 0 7px;
-    color: #263753;
-    font-size: 15px;
+.empty-selection h3,
+.no-bookings h2 {
+  font-size: 16px;
 }
 
-.empty-selection p, .no-bookings p {
-    margin: 0;
-    color: #8994a6;
-    font-size: 12px;
-    line-height: 1.6;
+.empty-selection p,
+.no-bookings p {
+  font-size: 13px;
+  color: gray;
 }
 
 .form-panel form label {
-    display: block;
-    margin: 15px 0 7px;
-    color: #526078;
-    font-size: 12px;
-    font-weight: bold;
+  display: block;
+  margin: 14px 0 7px;
+  font-size: 13px;
 }
 
 .form-panel input {
-    width: 100%;
-    height: 42px;
-    padding: 0 12px;
-    border: 1px solid #dce3ed;
-    border-radius: 7px;
-    outline: none;
-    color: #263753;
-    font-size: 12px;
+  width: 100%;
+  height: 40px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 13px;
 }
 
 .form-panel input:focus {
-    border-color: #1769e0;
+  outline: 1px solid #777;
 }
 
 .selected-slot-label {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 12px;
-    border-radius: 8px;
-    background: #eff5ff;
-    color: #65748b;
-    font-size: 12px;
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  border: 1px solid #ddd;
+  background: #f7f7f7;
+  font-size: 13px;
 }
 
 .selected-slot-label strong {
-    color: #1769e0;
-    font-size: 17px;
+  font-size: 15px;
 }
 
 .time-fields {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
 }
 
-.confirm-button, .back-button {
-    width: 100%;
-    margin-top: 22px;
-    padding: 13px;
-    border: none;
-    border-radius: 7px;
-    background: #1769e0;
-    color: white;
-    font-size: 13px;
-    font-weight: bold;
-    cursor: pointer;
-    text-align: center;
-    text-decoration: none;
-    display: block;
-}
+/* Buttons */
 
-.confirm-button:hover, .back-button:hover {
-    background: #1055b9;
-}
-
-.confirm-button span {
-    margin-left: 7px;
+.confirm-button,
+.back-button {
+  display: block;
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px;
+  background: #222;
+  color: white;
+  border: none;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 13px;
 }
 
 .clear-button {
-    width: 100%;
-    margin: 9px 0 0;
-    padding: 10px;
-    border: none;
-    background: transparent;
-    color: #78859a;
-    cursor: pointer;
-    font-size: 12px;
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
 }
+
+/* Booked details */
 
 .booking-list {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 18px;
-}
-
-.booking-card {
-    padding: 23px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
 }
 
 .booking-card-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding-bottom: 17px;
-    border-bottom: 1px solid #edf0f5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #ddd;
 }
 
 .booking-card-top h2 {
-    margin: 0;
-    color: #1769e0;
-    font-size: 25px;
+  font-size: 20px;
 }
 
 .status-pill {
-    padding: 6px 11px;
-    border-radius: 20px;
-    background: #e8f8f0;
-    color: #16845d;
-    font-size: 11px;
-    font-weight: bold;
+  padding: 5px 10px;
+  background: #dff2e3;
+  font-size: 12px;
 }
 
 .booking-information {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px 12px;
-    padding: 20px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  padding: 15px 0;
 }
 
 .booking-information div {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
 }
 
-.booking-information span, .booking-card-bottom > span {
-    color: #8994a6;
-    font-size: 11px;
+.booking-information span,
+.booking-card-bottom span {
+  color: gray;
+  font-size: 12px;
 }
 
 .booking-information strong {
-    color: #263753;
-    font-size: 13px;
-    overflow-wrap: anywhere;
+  font-size: 13px;
+  overflow-wrap: anywhere;
 }
 
 .booking-card-bottom {
-    padding-top: 15px;
-    border-top: 1px solid #edf0f5;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid #ddd;
 }
 
 .cancel-button {
-    padding: 8px 11px;
-    border: 1px solid #f0c6ca;
-    border-radius: 6px;
-    background: white;
-    color: #d64b58;
-    font-size: 11px;
-    cursor: pointer;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
 }
 
-.cancel-button:hover {
-    background: #fff1f2;
-}
+/* Empty booking */
 
 .no-bookings {
-    max-width: 480px;
-    margin: 55px auto;
-    padding: 45px 25px;
-    text-align: center;
+  max-width: 480px;
+  margin: 40px auto;
+  text-align: center;
 }
 
 .no-bookings .back-button {
-    width: auto;
-    max-width: 210px;
-    margin: 22px auto 0;
+  max-width: 220px;
+  margin: 20px auto 0;
 }
+
+/* Footer */
 
 footer {
-    padding: 22px;
-    text-align: center;
-    color: #98a2b3;
-    font-size: 11px;
+  padding: 18px;
+  text-align: center;
+  color: gray;
+  font-size: 12px;
 }
 
-@media (max-width: 900px) {
-    .page-container { width: 92%; }
-    .booking-layout { grid-template-columns: 1fr; }
-    .booking-list { grid-template-columns: 1fr; }
+/* Mobile */
+
+@media (max-width: 750px) {
+  .booking-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-list {
+    grid-template-columns: 1fr;
+  }
 }
 
-@media (max-width: 600px) {
-    .topbar { height: auto; padding: 17px 5%; flex-wrap: wrap; gap: 15px; }
-    nav { gap: 17px; }
-    nav a { font-size: 12px; }
-    .page-container { margin-top: 28px; }
-    .page-heading { align-items: flex-start; gap: 15px; }
-    .page-heading h1 { font-size: 25px; }
-    .slot-summary { min-width: 100px; padding: 11px; }
-    .slot-summary strong { font-size: 22px; }
-    .panel-heading { align-items: flex-start; flex-direction: column; }
-    .parking-panel, .form-panel { padding: 17px; }
-    .slot-grid { grid-template-columns: repeat(4, minmax(55px, 1fr)); gap: 8px; }
-    .parking-slot { min-height: 78px; }
-    .legend { gap: 15px; }
+@media (max-width: 500px) {
+  .topbar {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .page-heading {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .page-heading h1 {
+    font-size: 21px;
+  }
+
+  .slot-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .panel {
+    padding: 14px;
+  }
 }
