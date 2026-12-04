@@ -16,7 +16,7 @@ app.use(cors());
 app.use(express.json());
 
 
-// SIGN UP
+
 app.post('/signup', async (req, res) => {
     try {
         const { name, email, password } = req.body;
@@ -69,7 +69,7 @@ app.post('/signup', async (req, res) => {
 });
 
 
-// LOGIN
+
 app.post('/login', async (req, res) => {
     try {
         const { email, password } = req.body;
@@ -114,9 +114,6 @@ app.post('/login', async (req, res) => {
     }
 });
 
-
-// GET ALL BOOKINGS
-// USED TO CHECK WHICH PARKING SLOTS ARE OCCUPIED
 app.get('/bookings', auth, async (req, res) => {
     try {
         const bookings = await Booking.find();
@@ -133,7 +130,6 @@ app.get('/bookings', auth, async (req, res) => {
 });
 
 
-// GET MY BOOKINGS
 app.get('/my-bookings', auth, async (req, res) => {
     try {
         const bookings = await Booking.find({
@@ -152,29 +148,19 @@ app.get('/my-bookings', auth, async (req, res) => {
 });
 
 
-// ADD BOOKING
+
 app.post('/bookings', auth, async (req, res) => {
     try {
-        const {
-            slot,
-            name,
-            carNumber,
-            startTime,
-            endTime
-        } = req.body;
+        const { slot } = req.body;
 
-        if (!slot || !name || !carNumber || !startTime || !endTime) {
+        if (!slot) {
             return res.status(400).json({
-                message: 'Booking details are missing'
+                message: 'Please select a parking slot'
             });
         }
 
         const booking = new Booking({
-            slot,
-            name,
-            carNumber,
-            startTime,
-            endTime,
+            slot: slot,
             user: req.userId
         });
 
@@ -198,7 +184,7 @@ app.post('/bookings', auth, async (req, res) => {
 });
 
 
-// DELETE MY BOOKING
+
 app.delete('/bookings/:id', auth, async (req, res) => {
     try {
         const result = await Booking.findOneAndDelete({
@@ -226,7 +212,6 @@ app.delete('/bookings/:id', auth, async (req, res) => {
 });
 
 
-// CONNECT DATABASE
 mongoose.connect(process.env.MONGO_URL)
     .then(() => {
         console.log('MongoDB Connected Successfully');

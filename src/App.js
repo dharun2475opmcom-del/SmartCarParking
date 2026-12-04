@@ -25,7 +25,7 @@ function App() {
 
     const API = "http://localhost:5000";
 
-    // GET ALL BOOKINGS AND MY BOOKINGS
+    
     const getBookings = async () => {
         try {
             const token = localStorage.getItem("token");
@@ -56,7 +56,7 @@ function App() {
         }
     };
 
-    // LOAD BOOKINGS WHEN USER LOGS IN
+    
     useEffect(() => {
         if (user) {
             getBookings();
@@ -66,7 +66,7 @@ function App() {
         }
     }, [user]);
 
-    // ADD BOOKING
+    
     const addBooking = async (newBooking) => {
         try {
             const token = localStorage.getItem("token");
@@ -105,7 +105,7 @@ function App() {
         }
     };
 
-    // DELETE BOOKING
+    
     const deleteBooking = async (id) => {
         try {
             const token = localStorage.getItem("token");
@@ -143,7 +143,7 @@ function App() {
         }
     };
 
-    // LOGOUT
+    
     const logout = () => {
         localStorage.removeItem("token");
         localStorage.removeItem("user");

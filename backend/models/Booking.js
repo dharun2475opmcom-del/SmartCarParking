@@ -13,26 +13,6 @@ const bookingSchema = new mongoose.Schema({
         type: mongoose.Schema.Types.ObjectId,
         ref: 'User',
         required: true
-    },
-
-    name: {
-        type: String,
-        required: true
-    },
-
-    carNumber: {
-        type: String,
-        required: true
-    },
-
-    startTime: {
-        type: String,
-        required: true
-    },
-
-    endTime: {
-        type: String,
-        required: true
     }
 
 });
